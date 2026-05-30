@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Get in touch with Alex Mercer — Creative Developer. Let's discuss your project." />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Contact — Alex Mercer" />
+  <meta property="og:description" content="Start a conversation about your next project." />
+  <link rel="canonical" href="https://alexmercer.dev/contact.html" />
+  <title>Contact — Alex Mercer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="Alex Mercer — home"><span aria-hidden="true">AM</span></a>
+      <button class="nav-toggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Open navigation menu">
+        <span class="burger" aria-hidden="true"></span>
+      </button>
+      <nav id="primary-nav" aria-label="Primary navigation">
+        <ul role="list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+
+    <section class="page-hero page-hero--contact" aria-labelledby="contact-page-heading">
+      <div class="container">
+        <span class="eyebrow" aria-hidden="true">[ Let's Talk ]</span>
+        <h1 id="contact-page-heading">Start a<br/><em>Conversation</em></h1>
+        <p class="page-hero__sub">
+          I'm currently open to freelance projects and select full-time roles.
+          Tell me what you're building.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-contact" aria-labelledby="form-heading">
+      <div class="container contact-layout">
+
+        <!-- CONTACT INFO -->
+        <aside class="contact-info" aria-label="Contact information">
+          <dl class="info-list">
+            <div class="info-item">
+              <dt class="info-label">Email</dt>
+              <dd><a href="mailto:hello@alexmercer.dev" class="info-link">hello@alexmercer.dev</a></dd>
+            </div>
+            <div class="info-item">
+              <dt class="info-label">Based In</dt>
+              <dd>San Francisco, CA</dd>
+            </div>
+            <div class="info-item">
+              <dt class="info-label">Availability</dt>
+              <dd>
+                <span class="status-dot" aria-hidden="true"></span>
+                <span>Open to projects</span>
+              </dd>
+            </div>
+            <div class="info-item">
+              <dt class="info-label">Response Time</dt>
+              <dd>Within 24 hours</dd>
+            </div>
+          </dl>
+        </aside>
+
+        <!-- CONTACT FORM -->
+        <div class="contact-form-wrap">
+          <h2 id="form-heading" class="sr-only">Send a message</h2>
+
+          <!-- Live region for form feedback -->
+          <div
+            id="form-status"
+            role="status"
+            aria-live="polite"
+            aria-atomic="true"
+            class="form-status"
+          ></div>
+
+          <form
+            id="contact-form"
+            class="contact-form"
+            novalidate
+            aria-labelledby="form-heading"
+          >
+
+            <!-- Name -->
+            <div class="field-group">
+              <label for="name" class="field-label">
+                Full Name <span class="required" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                class="field-input"
+                autocomplete="name"
+                required
+                aria-required="true"
+                aria-describedby="name-error"
+                placeholder="Jane Smith"
+              />
+              <span id="name-error" class="field-error" role="alert" aria-live="assertive"></span>
+            </div>
+
+            <!-- Email -->
+            <div class="field-group">
+              <label for="email" class="field-label">
+                Email Address <span class="required" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="field-input"
+                autocomplete="email"
+                required
+                aria-required="true"
+                aria-describedby="email-error email-hint"
+                placeholder="jane@company.com"
+              />
+              <span id="email-hint" class="field-hint">We'll never share your email.</span>
+              <span id="email-error" class="field-error" role="alert" aria-live="assertive"></span>
+            </div>
+
+            <!-- Project Type -->
+            <div class="field-group">
+              <label for="project-type" class="field-label">
+                Project Type <span class="required" aria-hidden="true">*</span>
+              </label>
+              <div class="select-wrap">
+                <select
+                  id="project-type"
+                  name="project-type"
+                  class="field-input field-select"
+                  required
+                  aria-required="true"
+                  aria-describedby="project-type-error"
+                >
+                  <option value="" disabled selected>Select a type…</option>
+                  <option value="web-app">Web Application</option>
+                  <option value="design-system">Design System</option>
+                  <option value="branding">Branding &amp; Identity</option>
+                  <option value="consultation">Consultation</option>
+                  <option value="other">Other</option>
+                </select>
+                <span class="select-arrow" aria-hidden="true">↓</span>
+              </div>
+              <span id="project-type-error" class="field-error" role="alert" aria-live="assertive"></span>
+            </div>
+
+            <!-- Budget -->
+            <fieldset class="field-group field-group--radio" aria-describedby="budget-legend">
+              <legend id="budget-legend" class="field-label">Approximate Budget</legend>
+              <div class="radio-group" role="radiogroup" aria-labelledby="budget-legend">
+                <label class="radio-label">
+                  <input type="radio" name="budget" value="under-5k" class="radio-input" />
+                  <span class="radio-custom" aria-hidden="true"></span>
+                  Under $5k
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="budget" value="5k-20k" class="radio-input" />
+                  <span class="radio-custom" aria-hidden="true"></span>
+                  $5k – $20k
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="budget" value="20k-50k" class="radio-input" />
+                  <span class="radio-custom" aria-hidden="true"></span>
+                  $20k – $50k
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="budget" value="50k-plus" class="radio-input" />
+                  <span class="radio-custom" aria-hidden="true"></span>
+                  $50k+
+                </label>
+              </div>
+            </fieldset>
+
+            <!-- Message -->
+            <div class="field-group">
+              <label for="message" class="field-label">
+                Tell Me About Your Project <span class="required" aria-hidden="true">*</span>
+              </label>
+              <textarea
+                id="message"
+                name="message"
+                class="field-input field-textarea"
+                rows="6"
+                required
+                aria-required="true"
+                aria-describedby="message-error message-hint"
+                placeholder="Describe what you're building, your goals, and any challenges you're facing…"
+              ></textarea>
+              <span id="message-hint" class="field-hint">
+                Minimum 20 characters. Be as specific as you like.
+              </span>
+              <span id="message-error" class="field-error" role="alert" aria-live="assertive"></span>
+            </div>
+
+            <!-- Consent -->
+            <div class="field-group field-group--checkbox">
+              <label class="checkbox-label">
+                <input
+                  type="checkbox"
+                  id="consent"
+                  name="consent"
+                  class="checkbox-input"
+                  required
+                  aria-required="true"
+                  aria-describedby="consent-error"
+                />
+                <span class="checkbox-custom" aria-hidden="true"></span>
+                <span class="checkbox-text">
+                  I agree to the <a href="/privacy.html">privacy policy</a> and consent to being contacted about my inquiry.
+                  <span class="required" aria-hidden="true">*</span>
+                </span>
+              </label>
+              <span id="consent-error" class="field-error" role="alert" aria-live="assertive"></span>
+            </div>
+
+            <!-- Required note -->
+            <p class="required-note">
+              <span aria-hidden="true">*</span> Required fields
+            </p>
+
+            <button type="submit" class="btn btn-primary btn-submit" aria-describedby="form-status">
+              Send Message
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </button>
+
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        &copy; <time datetime="2026">2026</time> Alex Mercer. Built with semantic HTML &amp; a lot of coffee.
+      </p>
+      <nav aria-label="Social links">
+        <ul role="list" class="social-list">
+          <li><a href="https://github.com/" rel="noopener noreferrer" target="_blank" aria-label="GitHub (opens in new tab)">GitHub</a></li>
+          <li><a href="https://dribbble.com/" rel="noopener noreferrer" target="_blank" aria-label="Dribbble (opens in new tab)">Dribbble</a></li>
+          <li><a href="https://linkedin.com/" rel="noopener noreferrer" target="_blank" aria-label="LinkedIn (opens in new tab)">LinkedIn</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

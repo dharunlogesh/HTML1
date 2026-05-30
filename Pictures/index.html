@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Alex Mercer — Creative Developer & UX Engineer crafting digital experiences that feel as good as they look." />
+  <meta name="keywords" content="frontend developer, UX engineer, creative developer, web design, portfolio" />
+  <meta name="author" content="Alex Mercer" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://alexmercer.dev/" />
+  <meta property="og:title" content="Alex Mercer — Creative Developer" />
+  <meta property="og:description" content="Crafting digital experiences that feel as good as they look." />
+  <meta property="og:image" content="https://alexmercer.dev/og-image.png" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Alex Mercer — Creative Developer" />
+  <meta name="twitter:description" content="Crafting digital experiences that feel as good as they look." />
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://alexmercer.dev/" />
+
+  <title>Alex Mercer — Creative Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Skip Navigation for Keyboard / Screen Reader Users -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ============================================================
+       HEADER / NAV
+  ============================================================ -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="Alex Mercer — home">
+        <span aria-hidden="true">AM</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        aria-controls="primary-nav"
+        aria-expanded="false"
+        aria-label="Open navigation menu"
+      >
+        <span class="burger" aria-hidden="true"></span>
+      </button>
+
+      <nav id="primary-nav" aria-label="Primary navigation">
+        <ul role="list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       MAIN
+  ============================================================ -->
+  <main id="main-content" tabindex="-1">
+
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="grain"></div>
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+      </div>
+
+      <div class="hero-content">
+        <p class="eyebrow" aria-hidden="true">[ Creative Developer ]</p>
+        <h1 id="hero-heading">
+          <span class="line">Crafting interfaces</span>
+          <span class="line italic">that think.</span>
+        </h1>
+        <p class="hero-sub">
+          I'm <strong>Alex Mercer</strong> — a UX engineer blending rigorous
+          code with obsessive craft to build products people actually love.
+        </p>
+        <div class="hero-cta" role="group" aria-label="Primary actions">
+          <a href="work.html" class="btn btn-primary">View My Work</a>
+          <a href="contact.html" class="btn btn-ghost">Let's Talk</a>
+        </div>
+      </div>
+
+      <div class="hero-scroll" aria-hidden="true">
+        <span class="scroll-line"></span>
+        <span class="scroll-label">scroll</span>
+      </div>
+    </section>
+
+    <!-- SELECTED WORK -->
+    <section class="section-work" aria-labelledby="work-heading">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-tag" aria-hidden="true">02 —</span>
+          <h2 id="work-heading">Selected Work</h2>
+        </header>
+
+        <ol class="project-list" role="list" aria-label="Selected projects">
+
+          <li class="project-item">
+            <article aria-labelledby="proj-1-title">
+              <div class="project-meta">
+                <span class="project-num" aria-hidden="true">01</span>
+                <span class="project-tags">
+                  <span class="tag">UX Design</span>
+                  <span class="tag">React</span>
+                </span>
+              </div>
+              <h3 id="proj-1-title" class="project-title">
+                <a href="work.html#holo-dash" aria-describedby="proj-1-desc">Holo Dashboard</a>
+              </h3>
+              <p id="proj-1-desc" class="project-desc">
+                A real-time analytics platform with holographic data-viz for a Series-B fintech startup.
+              </p>
+              <a href="work.html#holo-dash" class="project-link" aria-label="Read full case study for Holo Dashboard">
+                Case Study →
+              </a>
+            </article>
+          </li>
+
+          <li class="project-item">
+            <article aria-labelledby="proj-2-title">
+              <div class="project-meta">
+                <span class="project-num" aria-hidden="true">02</span>
+                <span class="project-tags">
+                  <span class="tag">Design System</span>
+                  <span class="tag">TypeScript</span>
+                </span>
+              </div>
+              <h3 id="proj-2-title" class="project-title">
+                <a href="work.html#carbon-ds" aria-describedby="proj-2-desc">Carbon Design System</a>
+              </h3>
+              <p id="proj-2-desc" class="project-desc">
+                Built a 120-component library from zero, cutting design-to-dev time by 60% across 8 product teams.
+              </p>
+              <a href="work.html#carbon-ds" class="project-link" aria-label="Read full case study for Carbon Design System">
+                Case Study →
+              </a>
+            </article>
+          </li>
+
+          <li class="project-item">
+            <article aria-labelledby="proj-3-title">
+              <div class="project-meta">
+                <span class="project-num" aria-hidden="true">03</span>
+                <span class="project-tags">
+                  <span class="tag">Motion</span>
+                  <span class="tag">WebGL</span>
+                </span>
+              </div>
+              <h3 id="proj-3-title" class="project-title">
+                <a href="work.html#lumina" aria-describedby="proj-3-desc">Lumina Experience</a>
+              </h3>
+              <p id="proj-3-desc" class="project-desc">
+                Award-winning immersive brand experience combining WebGL shaders with editorial storytelling.
+              </p>
+              <a href="work.html#lumina" class="project-link" aria-label="Read full case study for Lumina Experience">
+                Case Study →
+              </a>
+            </article>
+          </li>
+
+        </ol>
+
+        <div class="work-cta">
+          <a href="work.html" class="btn btn-outline">All Projects</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS / EXPERTISE -->
+    <section class="section-skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-tag" aria-hidden="true">03 —</span>
+          <h2 id="skills-heading">Expertise</h2>
+        </header>
+
+        <dl class="skills-grid" aria-label="Areas of expertise">
+          <div class="skill-card">
+            <dt class="skill-name">Interface Engineering</dt>
+            <dd class="skill-desc">React, TypeScript, Next.js, performance budgets, Core Web Vitals.</dd>
+          </div>
+          <div class="skill-card">
+            <dt class="skill-name">Design Systems</dt>
+            <dd class="skill-desc">Component architecture, Storybook, accessibility-first tokens, multi-brand theming.</dd>
+          </div>
+          <div class="skill-card">
+            <dt class="skill-name">Motion & 3D</dt>
+            <dd class="skill-desc">GSAP, Framer Motion, Three.js, GLSL shaders, WebGPU experiments.</dd>
+          </div>
+          <div class="skill-card">
+            <dt class="skill-name">Accessibility</dt>
+            <dd class="skill-desc">WCAG 2.2 AA/AAA, ARIA patterns, screen reader testing, audit tooling.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- CTA STRIP -->
+    <section class="section-cta" aria-labelledby="cta-heading">
+      <div class="container">
+        <h2 id="cta-heading">Got a project in mind?</h2>
+        <p>I'm selective about what I take on — let's see if we're a good match.</p>
+        <a href="contact.html" class="btn btn-primary btn-lg">Start a Conversation</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        &copy; <time datetime="2026">2026</time> Alex Mercer. Built with semantic HTML &amp; a lot of coffee.
+      </p>
+      <nav aria-label="Social links">
+        <ul role="list" class="social-list">
+          <li>
+            <a href="https://github.com/" rel="noopener noreferrer" target="_blank" aria-label="GitHub (opens in new tab)">GitHub</a>
+          </li>
+          <li>
+            <a href="https://dribbble.com/" rel="noopener noreferrer" target="_blank" aria-label="Dribbble (opens in new tab)">Dribbble</a>
+          </li>
+          <li>
+            <a href="https://linkedin.com/" rel="noopener noreferrer" target="_blank" aria-label="LinkedIn (opens in new tab)">LinkedIn</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

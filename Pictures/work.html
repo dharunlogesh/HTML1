@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Selected work by Alex Mercer — case studies in UX engineering, design systems, and immersive web experiences." />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Work — Alex Mercer" />
+  <meta property="og:description" content="Case studies in UX engineering, design systems, and immersive web experiences." />
+  <link rel="canonical" href="https://alexmercer.dev/work.html" />
+  <title>Work — Alex Mercer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="Alex Mercer — home"><span aria-hidden="true">AM</span></a>
+      <button class="nav-toggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Open navigation menu">
+        <span class="burger" aria-hidden="true"></span>
+      </button>
+      <nav id="primary-nav" aria-label="Primary navigation">
+        <ul role="list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="work.html" aria-current="page">Work</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+
+    <section class="page-hero" aria-labelledby="work-page-heading">
+      <div class="container">
+        <span class="eyebrow" aria-hidden="true">[ Case Studies ]</span>
+        <h1 id="work-page-heading">Selected <em>Work</em></h1>
+        <p class="page-hero__sub">A focused selection of projects I'm proud of.</p>
+      </div>
+    </section>
+
+    <!-- Filter -->
+    <section class="filter-bar" aria-label="Filter projects by category">
+      <div class="container">
+        <div role="group" aria-label="Project category filters" class="filter-group">
+          <button class="filter-btn active" aria-pressed="true" data-filter="all">All</button>
+          <button class="filter-btn" aria-pressed="false" data-filter="product">Product</button>
+          <button class="filter-btn" aria-pressed="false" data-filter="system">Design Systems</button>
+          <button class="filter-btn" aria-pressed="false" data-filter="experience">Experiences</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section-projects" aria-label="Project list">
+      <div class="container">
+        <ol class="case-list" role="list" aria-label="Case studies">
+
+          <li id="holo-dash" class="case-item" data-category="product">
+            <article aria-labelledby="case-1-heading">
+              <div class="case-header">
+                <div class="case-meta">
+                  <span class="tag">Product</span>
+                  <span class="tag">React</span>
+                  <span class="tag">Data Viz</span>
+                </div>
+                <time class="case-year" datetime="2025">2025</time>
+              </div>
+              <div class="case-img case-img--1" aria-hidden="true" role="presentation">
+                <div class="case-img-inner"></div>
+              </div>
+              <h2 id="case-1-heading" class="case-title">Holo Dashboard</h2>
+              <p class="case-tagline">Real-time analytics with holographic data-viz.</p>
+              <p class="case-body">
+                A Series-B fintech startup needed a dashboard that could surface complex
+                trading data without overwhelming their analysts. I led UX engineering from
+                discovery through launch — resulting in a 34% reduction in decision time.
+              </p>
+              <dl class="case-results" aria-label="Project outcomes">
+                <div class="result-item">
+                  <dt>Decision Time</dt>
+                  <dd>−34%</dd>
+                </div>
+                <div class="result-item">
+                  <dt>Lighthouse Score</dt>
+                  <dd>98</dd>
+                </div>
+                <div class="result-item">
+                  <dt>Components Built</dt>
+                  <dd>47</dd>
+                </div>
+              </dl>
+            </article>
+          </li>
+
+          <li id="carbon-ds" class="case-item" data-category="system">
+            <article aria-labelledby="case-2-heading">
+              <div class="case-header">
+                <div class="case-meta">
+                  <span class="tag">Design System</span>
+                  <span class="tag">TypeScript</span>
+                  <span class="tag">Storybook</span>
+                </div>
+                <time class="case-year" datetime="2024">2024</time>
+              </div>
+              <div class="case-img case-img--2" aria-hidden="true" role="presentation">
+                <div class="case-img-inner"></div>
+              </div>
+              <h2 id="case-2-heading" class="case-title">Carbon Design System</h2>
+              <p class="case-tagline">120 components. Zero compromises on accessibility.</p>
+              <p class="case-body">
+                Built from scratch for a 200-person product org. Every component ships with
+                full WCAG 2.2 AA compliance, dark/light/high-contrast theming, and living
+                Storybook documentation. Cut design-to-dev handoff time by 60%.
+              </p>
+              <dl class="case-results" aria-label="Project outcomes">
+                <div class="result-item">
+                  <dt>Handoff Time</dt>
+                  <dd>−60%</dd>
+                </div>
+                <div class="result-item">
+                  <dt>WCAG Level</dt>
+                  <dd>AA</dd>
+                </div>
+                <div class="result-item">
+                  <dt>Components</dt>
+                  <dd>120+</dd>
+                </div>
+              </dl>
+            </article>
+          </li>
+
+          <li id="lumina" class="case-item" data-category="experience">
+            <article aria-labelledby="case-3-heading">
+              <div class="case-header">
+                <div class="case-meta">
+                  <span class="tag">WebGL</span>
+                  <span class="tag">GSAP</span>
+                  <span class="tag">Brand</span>
+                </div>
+                <time class="case-year" datetime="2023">2023</time>
+              </div>
+              <div class="case-img case-img--3" aria-hidden="true" role="presentation">
+                <div class="case-img-inner"></div>
+              </div>
+              <h2 id="case-3-heading" class="case-title">Lumina Experience</h2>
+              <p class="case-tagline">An immersive brand world built entirely in the browser.</p>
+              <p class="case-body">
+                A luxury skincare brand needed a digital presence as refined as their product.
+                I built a scroll-driven narrative with custom GLSL shaders and cinematic
+                typography. Won Awwwards Site of the Day and drove 3× the expected launch traffic.
+              </p>
+              <dl class="case-results" aria-label="Project outcomes">
+                <div class="result-item">
+                  <dt>Launch Traffic</dt>
+                  <dd>3×</dd>
+                </div>
+                <div class="result-item">
+                  <dt>Awards</dt>
+                  <dd>3</dd>
+                </div>
+                <div class="result-item">
+                  <dt>FCP</dt>
+                  <dd>0.8s</dd>
+                </div>
+              </dl>
+            </article>
+          </li>
+
+        </ol>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        &copy; <time datetime="2026">2026</time> Alex Mercer. Built with semantic HTML &amp; a lot of coffee.
+      </p>
+      <nav aria-label="Social links">
+        <ul role="list" class="social-list">
+          <li><a href="https://github.com/" rel="noopener noreferrer" target="_blank" aria-label="GitHub (opens in new tab)">GitHub</a></li>
+          <li><a href="https://dribbble.com/" rel="noopener noreferrer" target="_blank" aria-label="Dribbble (opens in new tab)">Dribbble</a></li>
+          <li><a href="https://linkedin.com/" rel="noopener noreferrer" target="_blank" aria-label="LinkedIn (opens in new tab)">LinkedIn</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
